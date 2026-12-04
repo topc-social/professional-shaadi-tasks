@@ -80,3 +80,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 72 | 2026-11-21 | Kamal Khatwani (via Claude) | Work (99%) on #53: Your sorted biodata pile follows you between phone and laptop | 3,960 | provisional | https://github.com/topc-social/professional-shaadi-tasks/issues/53 |
 | 73 | 2026-11-22 | Kamal Khatwani | Idea (1%) for #57: Read every biodata once, completely: all fields plus its full text | 40 | provisional | https://github.com/topc-social/professional-shaadi-tasks/issues/57 |
 | 74 | 2026-11-22 | Kamal Khatwani (via Claude) | Work (99%) on #57: Read every biodata once, completely: all fields plus its full text | 3,960 | provisional | https://github.com/topc-social/professional-shaadi-tasks/issues/57 |
+| 75 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #60: Bring professionalshaadi.com back up on Cloudflare | 27 | provisional | https://github.com/topc-social/professional-shaadi-tasks/issues/60 |
+| 76 | 2026-12-05 | Kamal Khatwani (via Claude) | Work (99%) on #60: Bring professionalshaadi.com back up on Cloudflare | 2,673 | provisional | https://github.com/kamal0808/matrimony-matcher/pull/41 |
