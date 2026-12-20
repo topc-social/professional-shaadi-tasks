@@ -84,3 +84,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 76 | 2026-12-05 | Kamal Khatwani (via Claude) | Work (99%) on #60: Bring professionalshaadi.com back up on Cloudflare | 2,673 | provisional | https://github.com/kamal0808/matrimony-matcher/pull/41 |
 | 77 | 2026-12-20 | Kamal Khatwani | Idea (1%) for #64: One app: Matches and the match board together, phone tabs, Android | 40 | provisional | https://github.com/topc-social/professional-shaadi-tasks/issues/64 |
 | 78 | 2026-12-20 | Kamal Khatwani (via Claude) | Work (99%) on #64: One app: Matches and the match board together, phone tabs, Android | 3,960 | provisional | https://github.com/kamal0808/matrimony-matcher/pull/43 |
+| 79 | 2026-12-20 | Kamal Khatwani | Idea (1%) for #65: Mumma joins his profile from an invite; fit scored on what he wants | 90 | provisional | https://github.com/topc-social/professional-shaadi-tasks/issues/65 |
+| 80 | 2026-12-20 | Kamal Khatwani (via Claude) | Work (99%) on #65: Mumma joins his profile from an invite; fit scored on what he wants | 8,910 | provisional | https://github.com/kamal0808/matrimony-matcher/pull/44 |
